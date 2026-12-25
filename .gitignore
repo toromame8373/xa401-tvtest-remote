@@ -1,0 +1,8 @@
+target/
+build/
+*.apk
+*.exe
+*.keystore
+*.idsig
+xa401-remote-mapping.json
+xa401-remote-mapping.csv
